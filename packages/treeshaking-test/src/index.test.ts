@@ -14,6 +14,7 @@ test('treeshaking works', async () => {
   const b = await rollup({
     input: [path.join(import.meta.dirname, 'index.ts')],
     plugins: [resolve()],
+    logLevel: 'silent',
     output,
   });
 

@@ -11,6 +11,9 @@
     "run-stats": "pnpm --filter @telegram-standard-bot-api/treeshaking-stats run-stats"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@types/node": "catalog:",
     "husky": "catalog:",
     "knip": "catalog:",
@@ -24,5 +27,5 @@
   "engines": {
     "node": "^22.18.0 || ^24.0.0 || >=26.0.0"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.30.1"
 }
